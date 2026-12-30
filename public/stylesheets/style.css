@@ -1,0 +1,29 @@
+
+body {
+    background-color: #138b91;
+    color: white;
+}
+
+.container {
+    padding-top: 20px;
+}
+
+.navbar {
+    background-color: transparent;
+    border: none;
+}
+
+.navbar a {
+    color: white !important;
+}
+
+.navbar a:hover {
+    background-color: transparent !important;
+    color: #eeeeee !important;
+    text-decoration: underline;
+}
+
+footer {
+    color: white;
+    margin-top: 30px;
+}
